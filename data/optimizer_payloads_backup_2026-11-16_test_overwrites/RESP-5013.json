@@ -1,0 +1,56 @@
+{
+ "scenario_id": 1012,
+ "execution_id": 5013,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": null,
+  "target_value": null,
+  "allocated_value": 4983588,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4983588,
+  "total_st_qty": 4843101,
+  "si_revenue": 1499174072.95,
+  "gm_pct": 21.8032,
+  "funding": 76505749.96,
+  "margin_tilt": 0.0,
+  "rules": [
+   {
+    "rule": "ST revenue for Lenovo, Dell = +12% vs baseline -> 763,808,551",
+    "metric": "ST_REVENUE",
+    "status": "APPLIED",
+    "achieved": 763811160.49,
+    "baseline": 681971920.27,
+    "target": 763808550.7024,
+    "note": "demand factor applied (overlapping assumptions compound)"
+   }
+  ],
+  "locked_combinations": 0,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "DEMAND",
+    "rule": "ST revenue for Lenovo, Dell = +12% vs baseline -> 763,808,551",
+    "factor": 1.12,
+    "combinations": 156,
+    "quarters": "all"
+   },
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 156,
+    "kept_at_reference": 271,
+    "held_combinations": 0,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 4983588,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [],
+ "result_rows": 18968
+}

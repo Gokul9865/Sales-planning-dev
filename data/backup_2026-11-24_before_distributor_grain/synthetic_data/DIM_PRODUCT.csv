@@ -1,0 +1,14 @@
+product_key,material_number,product_name,product_description,product_family,brand,product_type,business_unit,business_group,profit_center,is_active,created_at
+-1,N/A,Not Applicable,Not Applicable member for rows whose source grain has no product,N/A,N/A,N/A,N/A,N/A,N/A,1,2026-09-01 08:00:00
+1001,SYN-100-1001,Ryzen AI 9 HX 650,Synthetic mobile SKU - not a real AMD part number,Ryzen AI Mobile,Ryzen AI 9,MOBILE,Client,Client Computing (synthetic),PC-CLIENT-MOB,1,2026-09-01 08:00:00
+1002,SYN-100-1002,Ryzen AI 9 M640,Synthetic mobile SKU - not a real AMD part number,Ryzen AI Mobile,Ryzen AI 9,MOBILE,Client,Client Computing (synthetic),PC-CLIENT-MOB,1,2026-09-01 08:00:00
+1003,SYN-100-1003,Ryzen AI 7 M550,Synthetic mobile SKU - not a real AMD part number,Ryzen AI Mobile,Ryzen AI 7,MOBILE,Client,Client Computing (synthetic),PC-CLIENT-MOB,1,2026-09-01 08:00:00
+1004,SYN-100-1004,Ryzen AI 7 M540,Synthetic mobile SKU - not a real AMD part number,Ryzen AI Mobile,Ryzen AI 7,MOBILE,Client,Client Computing (synthetic),PC-CLIENT-MOB,1,2026-09-01 08:00:00
+1005,SYN-100-1005,Ryzen 9 D990,Synthetic desktop SKU - not a real AMD part number,Ryzen Desktop,Ryzen 9,DESKTOP,Client,Client Computing (synthetic),PC-CLIENT-DT,1,2026-09-01 08:00:00
+1006,SYN-100-1006,Ryzen 9 M980,Synthetic mobile SKU - not a real AMD part number,Ryzen Mobile,Ryzen 9,MOBILE,Client,Client Computing (synthetic),PC-CLIENT-MOB,1,2026-09-01 08:00:00
+1007,SYN-100-1007,Ryzen 7 D770,Synthetic desktop SKU - not a real AMD part number,Ryzen Desktop,Ryzen 7,DESKTOP,Client,Client Computing (synthetic),PC-CLIENT-DT,1,2026-09-01 08:00:00
+1008,SYN-100-1008,Ryzen 7 M760,Synthetic mobile SKU - not a real AMD part number,Ryzen Mobile,Ryzen 7,MOBILE,Client,Client Computing (synthetic),PC-CLIENT-MOB,1,2026-09-01 08:00:00
+1009,SYN-100-1009,Ryzen 5 D560,Synthetic desktop SKU - not a real AMD part number,Ryzen Desktop,Ryzen 5,DESKTOP,Client,Client Computing (synthetic),PC-CLIENT-DT,1,2026-09-01 08:00:00
+1010,SYN-100-1010,Ryzen 5 M530,Synthetic mobile SKU - not a real AMD part number,Ryzen Mobile,Ryzen 5,MOBILE,Client,Client Computing (synthetic),PC-CLIENT-MOB,1,2026-09-01 08:00:00
+1011,SYN-100-1011,Threadripper PRO W64,Synthetic workstation SKU - not a real AMD part number,Threadripper PRO,Threadripper PRO,WORKSTATION,Client,Client Computing (synthetic),PC-CLIENT-WS,1,2026-09-01 08:00:00
+1012,SYN-100-1012,Threadripper PRO W32,Synthetic workstation SKU - not a real AMD part number,Threadripper PRO,Threadripper PRO,WORKSTATION,Client,Client Computing (synthetic),PC-CLIENT-WS,1,2026-09-01 08:00:00

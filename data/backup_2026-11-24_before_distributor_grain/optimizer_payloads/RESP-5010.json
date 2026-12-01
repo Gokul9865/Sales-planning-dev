@@ -1,0 +1,59 @@
+{
+ "scenario_id": 1014,
+ "execution_id": 5010,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": null,
+  "target_value": null,
+  "allocated_value": 4769561,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4769561,
+  "total_st_qty": 4600000,
+  "si_revenue": 1431257250.57,
+  "gm_pct": 21.8282,
+  "funding": 72863416.13,
+  "margin_tilt": 0.0,
+  "rules": [
+   {
+    "rule": "SI quantity for AMD total = +10% vs baseline in FY27 Q1 -> 936,958",
+    "metric": "SI_QTY",
+    "operator": "EQ",
+    "target": 936958.0,
+    "achieved": 936958,
+    "baseline": 851780.0,
+    "status": "MET"
+   }
+  ],
+  "locked_combinations": 0,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 0,
+    "kept_at_reference": 427,
+    "held_combinations": 0,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "QUARTER_SI",
+    "rule": "SI quantity for AMD total = +10% vs baseline in FY27 Q1 -> 936,958",
+    "factor": 1.1,
+    "quarters": [
+     202701
+    ],
+    "combinations": 427,
+    "note": "other quarters keep their SI; inventory carries the difference"
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 4769561,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [],
+ "result_rows": 18968
+}

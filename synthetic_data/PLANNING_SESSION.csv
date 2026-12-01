@@ -1,0 +1,5 @@
+session_id,user_id,planning_year,baseline_version_id,active_scenario_id,session_status,workflow_stage,pending_inputs,pending_question,last_execution_id,conversation_reference,last_activity_at,created_at,updated_at
+9001,user_01,FY27,2,1001,COMPLETED,APPROVED,[],,5002,CONV-9001,2026-11-11 09:31:00,2026-11-09 09:55:00,2026-11-11 09:31:00
+9002,user_01,FY27,2,1006,ACTIVE,RESULTS_REVIEW,[],,5008,CONV-9002,2026-11-21 09:20:00,2026-11-10 08:40:00,2026-11-21 09:20:00
+9003,user_02,FY27,2,1007,EXPIRED,RESULTS_REVIEW,[],,5009,CONV-9003,2026-11-21 14:10:00,2026-11-09 14:25:00,2026-11-21 14:10:00
+9004,user_02,FY27,2,1005,ACTIVE,COLLECTING_INPUTS,"[""TARGET_SCOPE""]","Which regions should this scenario cover - all regions, only some, or all except some?",,CONV-9004,2026-11-11 10:22:00,2026-11-11 10:10:00,2026-11-11 10:22:00

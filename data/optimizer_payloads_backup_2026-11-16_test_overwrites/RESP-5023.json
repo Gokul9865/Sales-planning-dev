@@ -1,0 +1,71 @@
+{
+ "scenario_id": 1025,
+ "execution_id": 5023,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": null,
+  "target_value": null,
+  "allocated_value": 5152821,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 5152821,
+  "total_st_qty": 4600000,
+  "si_revenue": 1546146174.47,
+  "gm_pct": 21.8186,
+  "funding": 78713522.74,
+  "margin_tilt": 0.0,
+  "rules": [
+   {
+    "rule": "SI quantity for AMD total = +10% vs baseline -> 5,152,821",
+    "metric": "SI_QTY",
+    "operator": "EQ",
+    "target": 5152821.3,
+    "achieved": 5152821,
+    "baseline": 4684383.0,
+    "status": "MET"
+   }
+  ],
+  "locked_combinations": 0,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 0,
+    "kept_at_reference": 427,
+    "held_combinations": 0,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "ALLOCATION",
+    "pins": [
+     {
+      "rule": "SI quantity for AMD total = +10% vs baseline -> 5,152,821",
+      "target": 5152821.3,
+      "combinations": 427
+     }
+    ],
+    "k_min": 1.1,
+    "k_max": 1.1,
+    "k_by_region": {
+     "1": 1.1,
+     "2": 1.1,
+     "3": 1.1,
+     "4": 1.1,
+     "5": 1.1,
+     "6": 1.1,
+     "7": 1.1
+    },
+    "method": "iterative proportional fitting (raking) within inventory and change limits"
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 5152821,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [],
+ "result_rows": 18968
+}

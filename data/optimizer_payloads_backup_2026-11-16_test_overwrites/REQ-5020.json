@@ -1,0 +1,85 @@
+{
+ "scenario_id": 1021,
+ "execution_id": 5020,
+ "scenario_version": 1,
+ "scenario_type": "TOP_DOWN_ALLOCATION",
+ "planning_year": "FY27",
+ "baseline_version_id": 2,
+ "start_execution_id": null,
+ "planning_horizon": [
+  202701,
+  202702,
+  202703,
+  202704
+ ],
+ "target": {
+  "metric": "SI_QTY",
+  "value": 4890000.0,
+  "unit": "UNITS",
+  "scope": "AMD_TOTAL"
+ },
+ "objective": {
+  "type": "ALLOCATE",
+  "metric": null,
+  "scope": null
+ },
+ "include_scope": null,
+ "exclusions": [],
+ "rules": [
+  {
+   "metric": "SI_SHARE",
+   "operator": "GE",
+   "value": 20.0,
+   "basis": "ABSOLUTE",
+   "scope": {
+    "region_keys": [
+     3
+    ],
+    "customer_keys": [],
+    "product_keys": [],
+    "brands": [],
+    "label": "EMEA"
+   },
+   "share_of": {
+    "region_keys": [],
+    "customer_keys": [],
+    "product_keys": [],
+    "brands": [],
+    "label": "AMD total"
+   },
+   "quarters": null,
+   "target_value": 20.0,
+   "baseline_value": 18.9591,
+   "label": "SI share for EMEA >= 20% (share of AMD total) -> 20.00"
+  }
+ ],
+ "business_rules": {
+  "customer_woi_floor_weeks": 6.0,
+  "default_max_mix_shift_pct": 30.0
+ },
+ "baseline_context": {
+  "source": "SYNTHETIC FACT_BASELINE_PLANNING - FY27 Baseline - Nov 2026 snapshot (as of 2026-11-07)",
+  "period": "FY27 Q1 - FY27 Q4",
+  "totals": {
+   "SI_QTY": 4684383.0,
+   "ST_QTY": 4600000.0,
+   "BOH": 979782.0,
+   "EOH": 1064165.0,
+   "WOI": 10.55,
+   "SI_REVENUE": 1405576908.91,
+   "SI_COGS": 1098901331.67,
+   "GM_PCT": 21.82,
+   "FUNDING": 71557197.55
+  },
+  "rules": [
+   {
+    "rule": "SI share for EMEA >= 20% (share of AMD total) -> 20.00",
+    "metric": "SI_SHARE",
+    "scope": "EMEA",
+    "baseline": 18.9591,
+    "target": 20.0,
+    "reference_execution_id": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "scenario_id": 1017,
+ "execution_id": 5018,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": null,
+  "target_value": null,
+  "allocated_value": 4684383,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4684383,
+  "total_st_qty": 4600000,
+  "si_revenue": 1405576908.91,
+  "gm_pct": 21.8185,
+  "funding": 60823617.94,
+  "margin_tilt": 0.0,
+  "rules": [
+   {
+    "rule": "funding for AMD total = -15% vs baseline -> 60,823,618",
+    "metric": "FUNDING",
+    "operator": "EQ",
+    "target": 60823617.9175,
+    "achieved": 60823617.94,
+    "baseline": 71557197.55,
+    "status": "MET"
+   },
+   {
+    "rule": "SI revenue for AMD total >= 95% of baseline -> 1,335,298,063",
+    "metric": "SI_REVENUE",
+    "operator": "GE",
+    "target": 1335298063.4645,
+    "achieved": 1405576908.91,
+    "baseline": 1405576908.91,
+    "status": "MET"
+   }
+  ],
+  "locked_combinations": 0,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 0,
+    "kept_at_reference": 427,
+    "held_combinations": 0,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "FUNDING",
+    "rule": "funding for AMD total = -15% vs baseline -> 60,823,618",
+    "factor": 0.85
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 4684383,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [],
+ "result_rows": 18968
+}

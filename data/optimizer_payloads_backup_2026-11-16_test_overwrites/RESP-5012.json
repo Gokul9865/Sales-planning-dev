@@ -1,0 +1,72 @@
+{
+ "scenario_id": 1011,
+ "execution_id": 5012,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": "SI_QTY",
+  "target_value": 4684383,
+  "allocated_value": 4684383,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4684383,
+  "total_st_qty": 4600000,
+  "si_revenue": 1530242623.35,
+  "gm_pct": 22.8232,
+  "funding": 77840233.88,
+  "margin_tilt": 20.0,
+  "rules": [],
+  "locked_combinations": 0,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 0,
+    "kept_at_reference": 427,
+    "held_combinations": 0,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "ALLOCATION",
+    "pins": [
+     {
+      "rule": "Total volume target",
+      "target": 4684383.0,
+      "combinations": 427
+     }
+    ],
+    "k_min": 0.7825,
+    "k_max": 1.3,
+    "k_by_region": {
+     "1": 0.9889,
+     "2": 0.9859,
+     "3": 1.0007,
+     "4": 1.0087,
+     "5": 1.019,
+     "6": 1.0161,
+     "7": 0.9891
+    },
+    "method": "iterative proportional fitting (raking) within inventory and change limits"
+   },
+   {
+    "lever": "MARGIN_TILT",
+    "metric": "SI_REVENUE",
+    "strength": 20.0,
+    "note": "k is tilted toward combinations with better unit margin / revenue"
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 4684383,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [
+  {
+   "code": "DEFAULT_MAX_CHANGE_APPLIED",
+   "message": "No max change limit given; the mock applied +/-30% per combination"
+  }
+ ],
+ "result_rows": 18968
+}

@@ -1,0 +1,55 @@
+scenario_parameter_id,scenario_id,scenario_version,parameter_code,parameter_name,parameter_category,metric_key,comparison_operator,value_basis,parameter_value_numeric,parameter_value_text,parameter_unit,parameter_scope,region_key,customer_key,product_key,quarter_key,is_active,parameter_version,created_by,created_at
+7001,1001,1,TARGET_YEAR,Planning year,FILTER,,,,,FY27,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-09 10:12:00
+7002,1001,1,PLANNING_HORIZON,Optimization horizon,FILTER,,,,4,"{""quarters"": [202701, 202702, 202703, 202704]}",QUARTERS,AMD_TOTAL,,,,,0,1,user_01,2026-11-09 10:12:00
+7003,1001,1,OBJECTIVE_TYPE,Optimizer objective,OBJECTIVE,,,,,ALLOCATE,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-09 10:12:00
+7004,1001,1,VOLUME_ANCHOR,Total SI volume basis,ASSUMPTION,,,,,TARGET,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-09 10:12:00
+7005,1001,1,TOTAL_VOLUME_TARGET,Total volume target (Water Level),TARGET,1,EQ,ABSOLUTE,4890000.0,"{""entered"": ""4,890K units""}",UNITS,AMD_TOTAL,,,,,0,1,user_01,2026-11-09 10:12:00
+7006,1001,1,TARGET_SCOPE,Planning scope,FILTER,,,,,AMD_TOTAL,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-09 10:12:00
+7007,1001,1,RULE_SI_SHARE,SI share for EMEA >= 20% (share of AMD total) -> 20.00,CONSTRAINT,11,GE,ABSOLUTE,20.0,"{""metric"": ""SI_SHARE"", ""note"": ""User: Keep the EMEA allocation at least 20%"", ""baseline_value"": 18.9591, ""target_value"": 20.0, ""scope"": {""regions"": [{""key"": 3, ""name"": ""EMEA""}], ""customers"": [], ""products"": [], ""brands"": []}}",SI_SHARE,REGION,3,,,,0,1,user_01,2026-11-09 10:12:00
+7008,1001,2,TARGET_YEAR,Planning year,FILTER,,,,,FY27,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 14:05:00
+7009,1001,2,PLANNING_HORIZON,Optimization horizon,FILTER,,,,4,"{""quarters"": [202701, 202702, 202703, 202704]}",QUARTERS,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 14:05:00
+7010,1001,2,OBJECTIVE_TYPE,Optimizer objective,OBJECTIVE,,,,,ALLOCATE,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 14:05:00
+7011,1001,2,VOLUME_ANCHOR,Total SI volume basis,ASSUMPTION,,,,,TARGET,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 14:05:00
+7012,1001,2,TOTAL_VOLUME_TARGET,Total volume target (Water Level),TARGET,1,EQ,ABSOLUTE,4890000.0,"{""entered"": ""4,890K units""}",UNITS,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 14:05:00
+7013,1001,2,TARGET_SCOPE,Planning scope,FILTER,,,,,AMD_TOTAL,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 14:05:00
+7014,1001,2,RULE_SI_SHARE,SI share for EMEA >= 20% (share of AMD total) -> 20.00,CONSTRAINT,11,GE,ABSOLUTE,20.0,"{""metric"": ""SI_SHARE"", ""note"": ""User: Keep the EMEA allocation at least 20%"", ""baseline_value"": 18.9591, ""target_value"": 20.0, ""scope"": {""regions"": [{""key"": 3, ""name"": ""EMEA""}], ""customers"": [], ""products"": [], ""brands"": []}}",SI_SHARE,REGION,3,,,,1,1,user_01,2026-11-10 14:05:00
+7015,1001,2,RULE_SI_QTY,"SI quantity for EMEA = +5% vs last run -> 1,026,908",TARGET,1,EQ,PCT_CHANGE_VS_LAST_RUN,5.0,"{""metric"": ""SI_QTY"", ""note"": ""User: Increase EMEA by 5%"", ""baseline_value"": 888119.0, ""target_value"": 1026908.4, ""reference_execution_id"": 5001, ""scope"": {""regions"": [{""key"": 3, ""name"": ""EMEA""}], ""customers"": [], ""products"": [], ""brands"": []}}",PERCENT,REGION,3,,,,1,1,user_01,2026-11-10 14:05:00
+7016,1002,1,TARGET_YEAR,Planning year,FILTER,,,,,FY27,TEXT,AMD_TOTAL,,,,,1,1,user_02,2026-11-09 14:45:00
+7017,1002,1,PLANNING_HORIZON,Optimization horizon,FILTER,,,,4,"{""quarters"": [202701, 202702, 202703, 202704]}",QUARTERS,AMD_TOTAL,,,,,1,1,user_02,2026-11-09 14:45:00
+7018,1002,1,OBJECTIVE_TYPE,Optimizer objective,OBJECTIVE,,,,,FORECAST,TEXT,AMD_TOTAL,,,,,1,1,user_02,2026-11-09 14:45:00
+7019,1002,1,FORECAST_METHOD,Forecast approach,ASSUMPTION,,,,,BASELINE_ST_FORECAST_WITH_ADJUSTMENTS,TEXT,AMD_TOTAL,,,,,1,1,user_02,2026-11-09 14:45:00
+7020,1002,1,TARGET_SCOPE,Planning scope,FILTER,,,,,AMD_TOTAL,TEXT,AMD_TOTAL,,,,,1,1,user_02,2026-11-09 14:45:00
+7021,1002,1,RULE_ST_QTY,"ST quantity for Ryzen AI 9 = +8% vs baseline in 202703, 202704 -> 462,282",TARGET,2,EQ,PCT_CHANGE,8.0,"{""metric"": ""ST_QTY"", ""quarters"": [202703, 202704], ""baseline_value"": 428039.0, ""target_value"": 462282.12, ""scope"": {""regions"": [], ""customers"": [], ""products"": [], ""brands"": [""Ryzen AI 9""]}}",PERCENT,BRAND,,,,,1,1,user_02,2026-11-09 14:45:00
+7022,1002,1,RULE_ST_QTY,"ST quantity for Ryzen AI 7 = +8% vs baseline in 202703, 202704 -> 767,609",TARGET,2,EQ,PCT_CHANGE,8.0,"{""metric"": ""ST_QTY"", ""quarters"": [202703, 202704], ""baseline_value"": 710749.0, ""target_value"": 767608.92, ""scope"": {""regions"": [], ""customers"": [], ""products"": [], ""brands"": [""Ryzen AI 7""]}}",PERCENT,BRAND,,,,,1,1,user_02,2026-11-09 14:45:00
+7023,1002,1,RULE_ST_QTY,"ST quantity for Greater China = -5% vs baseline -> 800,736",TARGET,2,EQ,PCT_CHANGE,-5.0,"{""metric"": ""ST_QTY"", ""baseline_value"": 842880.0, ""target_value"": 800736.0, ""scope"": {""regions"": [{""key"": 4, ""name"": ""Greater China""}], ""customers"": [], ""products"": [], ""brands"": []}}",PERCENT,REGION,4,,,,1,1,user_02,2026-11-09 14:45:00
+7024,1003,1,TARGET_YEAR,Planning year,FILTER,,,,,FY27,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7025,1003,1,PLANNING_HORIZON,Optimization horizon,FILTER,,,,4,"{""quarters"": [202701, 202702, 202703, 202704]}",QUARTERS,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7026,1003,1,OBJECTIVE_TYPE,Optimizer objective,OBJECTIVE,,,,,MAXIMIZE,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7027,1003,1,OBJECTIVE_METRIC,Objective metric,OBJECTIVE,,,,,GM_PCT,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7028,1003,1,VOLUME_ANCHOR,Total SI volume basis,ASSUMPTION,,,,,TARGET,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7029,1003,1,TOTAL_VOLUME_TARGET,Total volume target (Water Level),TARGET,1,EQ,ABSOLUTE,4890000.0,"{""entered"": ""4,890K units""}",UNITS,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7030,1003,1,TARGET_SCOPE,Planning scope,FILTER,,,,,AMD_TOTAL,TEXT,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7031,1003,1,RULE_GM_PCT,GM% for AMD total >= 23% -> 23.00,CONSTRAINT,9,GE,ABSOLUTE,23.0,"{""metric"": ""GM_PCT"", ""note"": ""User: margin must be at least 23.0%"", ""baseline_value"": 21.8185, ""target_value"": 23.0}",GM_PCT,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7032,1003,1,RULE_SI_QTY,SI quantity per combination change within +/-30% for AMD total,CONSTRAINT,1,WITHIN,PCT_CHANGE,30.0,"{""metric"": ""SI_QTY"", ""baseline_value"": 4684383.0}",PERCENT,AMD_TOTAL,,,,,0,1,user_01,2026-11-10 10:50:00
+7033,1003,2,TARGET_YEAR,Planning year,FILTER,,,,,FY27,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7034,1003,2,PLANNING_HORIZON,Optimization horizon,FILTER,,,,4,"{""quarters"": [202701, 202702, 202703, 202704]}",QUARTERS,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7035,1003,2,OBJECTIVE_TYPE,Optimizer objective,OBJECTIVE,,,,,MAXIMIZE,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7036,1003,2,OBJECTIVE_METRIC,Objective metric,OBJECTIVE,,,,,GM_PCT,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7037,1003,2,VOLUME_ANCHOR,Total SI volume basis,ASSUMPTION,,,,,TARGET,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7038,1003,2,TOTAL_VOLUME_TARGET,Total volume target (Water Level),TARGET,1,EQ,ABSOLUTE,4890000.0,"{""entered"": ""4,890K units""}",UNITS,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7039,1003,2,TARGET_SCOPE,Planning scope,FILTER,,,,,AMD_TOTAL,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7040,1003,2,RULE_GM_PCT,GM% for AMD total >= 22.6% -> 22.60,CONSTRAINT,9,GE,ABSOLUTE,22.6,"{""metric"": ""GM_PCT"", ""note"": ""User: margin must be at least 22.6%"", ""baseline_value"": 21.8185, ""target_value"": 22.6}",GM_PCT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7041,1003,2,RULE_SI_QTY,SI quantity per combination change within +/-30% for AMD total,CONSTRAINT,1,WITHIN,PCT_CHANGE,30.0,"{""metric"": ""SI_QTY"", ""baseline_value"": 4684383.0}",PERCENT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 11:38:00
+7042,1004,1,TARGET_YEAR,Planning year,FILTER,,,,,FY27,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 08:55:00
+7043,1004,1,PLANNING_HORIZON,Optimization horizon,FILTER,,,,4,"{""quarters"": [202701, 202702, 202703, 202704]}",QUARTERS,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 08:55:00
+7044,1004,1,OBJECTIVE_TYPE,Optimizer objective,OBJECTIVE,,,,,ALLOCATE,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 08:55:00
+7045,1004,1,VOLUME_ANCHOR,Total SI volume basis,ASSUMPTION,,,,,TARGET,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 08:55:00
+7046,1004,1,TOTAL_VOLUME_TARGET,Total volume target (Water Level),TARGET,1,EQ,ABSOLUTE,5200000.0,"{""entered"": ""5.2M units (stretch)""}",UNITS,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 08:55:00
+7047,1004,1,TARGET_SCOPE,Planning scope,FILTER,,,,,AMD_TOTAL,TEXT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 08:55:00
+7048,1004,1,RULE_SI_SHARE,SI share for EMEA >= 20% (share of AMD total) -> 20.00,CONSTRAINT,11,GE,ABSOLUTE,20.0,"{""metric"": ""SI_SHARE"", ""note"": ""User: Keep the EMEA allocation at least 20%"", ""baseline_value"": 18.9591, ""target_value"": 20.0, ""scope"": {""regions"": [{""key"": 3, ""name"": ""EMEA""}], ""customers"": [], ""products"": [], ""brands"": []}}",SI_SHARE,REGION,3,,,,1,1,user_01,2026-11-10 08:55:00
+7049,1004,1,RULE_WOI,weeks of inventory for AMD total <= 14 weeks -> 14.00,CONSTRAINT,8,LE,ABSOLUTE,14.0,"{""metric"": ""WOI"", ""baseline_value"": 10.5524, ""target_value"": 14.0}",WOI,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 08:55:00
+7050,1004,1,RULE_ST_QTY,"ST quantity for AMD total = +8% vs baseline -> 4,968,000",TARGET,2,EQ,PCT_CHANGE,8.0,"{""metric"": ""ST_QTY"", ""note"": ""Best-case demand +8%"", ""baseline_value"": 4600000.0, ""target_value"": 4968000.0}",PERCENT,AMD_TOTAL,,,,,1,1,user_01,2026-11-10 08:55:00
+7051,1005,1,TARGET_YEAR,Planning year,FILTER,,,,,FY27,TEXT,AMD_TOTAL,,,,,1,1,user_02,2026-11-11 10:22:00
+7052,1005,1,PLANNING_HORIZON,Optimization horizon,FILTER,,,,4,"{""quarters"": [202701, 202702, 202703, 202704]}",QUARTERS,AMD_TOTAL,,,,,1,1,user_02,2026-11-11 10:22:00
+7053,1005,1,OBJECTIVE_TYPE,Optimizer objective,OBJECTIVE,,,,,ALLOCATE,TEXT,AMD_TOTAL,,,,,1,1,user_02,2026-11-11 10:22:00
+7054,1005,1,RULE_SI_SHARE,SI share for India >= 7% (share of AMD total),CONSTRAINT,11,GE,ABSOLUTE,7.0,"{""metric"": ""SI_SHARE"", ""note"": ""User: India should be at least 7%"", ""scope"": {""regions"": [{""key"": 7, ""name"": ""India""}], ""customers"": [], ""products"": [], ""brands"": []}}",SI_SHARE,REGION,7,,,,1,1,user_02,2026-11-11 10:22:00

@@ -1,0 +1,61 @@
+{
+ "scenario_id": 1031,
+ "execution_id": 5026,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": "SI_QTY",
+  "target_value": 4890000.0,
+  "allocated_value": 4890000,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4890000,
+  "total_st_qty": 4600000,
+  "si_revenue": 1467278945.47,
+  "gm_pct": 21.8185,
+  "funding": 74698522.22,
+  "margin_tilt": 0.0,
+  "rules": [],
+  "locked_combinations": 0,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 0,
+    "kept_at_reference": 427,
+    "held_combinations": 0,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "ALLOCATION",
+    "pins": [
+     {
+      "rule": "Total volume target",
+      "target": 4890000.0,
+      "combinations": 427
+     }
+    ],
+    "k_min": 1.0439,
+    "k_max": 1.0439,
+    "k_by_region": {
+     "1": 1.0439,
+     "2": 1.0439,
+     "3": 1.0439,
+     "4": 1.0439,
+     "5": 1.0439,
+     "6": 1.0439,
+     "7": 1.0439
+    },
+    "method": "iterative proportional fitting (raking) within inventory and change limits"
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 4890000,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [],
+ "result_rows": 18968
+}

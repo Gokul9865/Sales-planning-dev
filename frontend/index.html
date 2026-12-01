@@ -1,0 +1,132 @@
+<!doctype html>
+<!--
+  AMD Sales Planning AI Orchestrator - frontend shell.
+  No build step: plain HTML/CSS + ES modules served by FastAPI from /frontend.
+  Two views: #chat (planning assistant) and #explorer (synthetic data explorer).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sales Planning Orchestrator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">SP</span><div><strong>Sales Planning</strong><small>AI Orchestrator &#xB7; FY27</small></div></div>
+    <nav>
+      <a href="#chat" data-view="chat" class="nav-link">Planning Assistant</a>
+      <a href="#scenarios" data-view="scenarios" class="nav-link">Scenarios</a>
+      <a href="#explorer" data-view="explorer" class="nav-link">Data Explorer</a>
+    </nav>
+    <div id="system-badges" class="badges"></div>
+  </header>
+
+  <!-- ============================ CHAT VIEW ============================ -->
+  <main id="view-chat" class="view chat-layout">
+    <aside class="panel left">
+      <button id="new-chat" class="btn primary block">+ New chat</button>
+      <h3>Conversations</h3>
+      <ul id="session-list" class="list"></ul>
+      <h3>Scenarios</h3>
+      <ul id="scenario-list" class="list"></ul>
+    </aside>
+
+    <section class="chat">
+      <div id="messages" class="messages"></div>
+      <div id="suggestions" class="suggestions"></div>
+      <form id="chat-form" class="composer">
+        <textarea id="chat-input" rows="2" placeholder="Ask a planning question or describe a scenario change..." required></textarea>
+        <button id="send-btn" class="btn primary" type="submit">Send</button>
+      </form>
+    </section>
+
+    <aside class="panel right">
+      <h3>Active scenario</h3>
+      <div id="scenario-panel" class="scenario-panel"><p class="muted">No scenario selected.</p></div>
+    </aside>
+  </main>
+
+  <!-- ========================== SCENARIOS VIEW ========================= -->
+  <main id="view-scenarios" class="view explorer hidden">
+    <section class="panel-box">
+      <h2>Scenario Comparison</h2>
+      <p class="muted">Each scenario captures its own optimization inputs. Select a scenario to load its plan breakdown and
+        compare trade-offs. Values are FY27 totals from each scenario's latest completed run (synthetic data, Phase 1 optimizer).</p>
+      <div class="filter-bar">
+        <strong>FILTER</strong>
+        <label>REGION<select id="sc-region"></select></label>
+        <label>CUSTOMER<select id="sc-customer"></select></label>
+        <span id="sc-scope" class="tag warn"></span>
+        <button id="sc-clear" class="btn" style="margin-left:auto">&#x2715; Clear filters</button>
+      </div>
+      <div id="sc-cards" class="sc-cards"></div>
+      <details id="sc-manage" class="sc-manage">
+        <summary>All scenarios (including drafts) &#xB7; delete</summary>
+        <p class="muted small">Deleting removes the scenario, its parameters, optimizer runs and results permanently. The
+          approved (final) plan, a running scenario, and a scenario another scenario starts from can't be deleted.</p>
+        <div id="sc-all"></div>
+      </details>
+      <p id="sc-msg" class="small"></p>
+    </section>
+    <section class="panel-box">
+      <div class="breakdown-head">
+        <h3 class="h3-plain">Plan Breakdown</h3>
+        <div id="sc-views" class="seg-toggle">
+          <button data-view="quarter" class="active">Quarter</button><button data-view="customer">Customer</button>
+          <button data-view="region">Region</button><button data-view="brand">Brand</button>
+          <button data-view="family">Family</button><button data-view="distributor">Distributor</button>
+        </div>
+        <label class="muted">Period <select id="sc-period"></select></label>
+        <button id="sc-export" class="btn">&#x2913; Export</button>
+      </div>
+      <div id="sc-breakdown" class="scroll-x"></div>
+      <p id="sc-note" class="muted small"></p>
+    </section>
+  </main>
+
+  <!-- ========================== EXPLORER VIEW ========================== -->
+  <main id="view-explorer" class="view explorer hidden">
+    <div class="explorer-head">
+      <h2>Synthetic Data Explorer</h2>
+      <span class="tag warn">Development tool &#xB7; synthetic data</span>
+    </div>
+    <div id="summary-cards" class="cards"></div>
+    <div class="tabs">
+      <button class="tab active" data-tab="tables">Tables</button>
+      <button class="tab" data-tab="charts">Charts</button>
+      <button class="tab" data-tab="relationships">Relationships</button>
+    </div>
+
+    <section id="tab-tables" class="tab-body">
+      <div class="explorer-grid">
+        <aside id="table-list" class="panel"></aside>
+        <div>
+          <div id="table-meta"></div>
+          <div class="table-toolbar">
+            <select id="filter-col"></select>
+            <input id="filter-val" placeholder="filter value">
+            <button id="filter-apply" class="btn">Apply</button>
+            <button id="filter-clear" class="btn">Clear</button>
+            <span id="page-info" class="muted"></span>
+            <button id="page-prev" class="btn">&lt;</button>
+            <button id="page-next" class="btn">&gt;</button>
+          </div>
+          <div id="table-records" class="scroll-x"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-charts" class="tab-body hidden">
+      <div class="filters" id="chart-filters"></div>
+      <div class="chart-grid" id="charts"></div>
+    </section>
+
+    <section id="tab-relationships" class="tab-body hidden">
+      <div id="relationships" class="scroll-x"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

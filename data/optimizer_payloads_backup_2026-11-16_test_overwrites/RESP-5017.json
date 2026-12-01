@@ -1,0 +1,72 @@
+{
+ "scenario_id": 1016,
+ "execution_id": 5017,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": null,
+  "target_value": null,
+  "allocated_value": 4426987,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4426987,
+  "total_st_qty": 4600000,
+  "si_revenue": 1326275743.26,
+  "gm_pct": 21.7806,
+  "funding": 67519835.38,
+  "margin_tilt": 0.0,
+  "rules": [
+   {
+    "rule": "weeks of inventory for AMD total = 8 weeks -> 8.00",
+    "metric": "WOI",
+    "operator": "EQ",
+    "target": 8.0,
+    "achieved": 8.0,
+    "baseline": 10.55,
+    "status": "MET"
+   },
+   {
+    "rule": "ST quantity for AMD total = +0% vs baseline -> 4,600,000",
+    "metric": "ST_QTY",
+    "status": "APPLIED",
+    "achieved": 4600000,
+    "baseline": 4600000.0,
+    "target": 4600000.0,
+    "note": "demand factor applied (overlapping assumptions compound)"
+   }
+  ],
+  "locked_combinations": 0,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "DEMAND",
+    "rule": "ST quantity for AMD total = +0% vs baseline -> 4,600,000",
+    "factor": 1.0,
+    "combinations": 427,
+    "quarters": "all"
+   },
+   {
+    "lever": "WOI_POLICY",
+    "rule": "weeks of inventory for AMD total = 8 weeks -> 8.00",
+    "weeks": 8.0,
+    "operator": "EQ",
+    "combinations": 427
+   },
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 427,
+    "kept_at_reference": 0,
+    "held_combinations": 0,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 4426987,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [],
+ "result_rows": 18968
+}

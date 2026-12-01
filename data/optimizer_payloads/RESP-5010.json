@@ -1,0 +1,905 @@
+{
+ "scenario_id": 1008,
+ "execution_id": 5010,
+ "execution_status": "COMPLETED",
+ "solver_status": "OPTIMAL",
+ "synthetic": true,
+ "engine": "sales-optimizer-1.0 (Pyomo + HiGHS)",
+ "summary": {
+  "target_metric": null,
+  "target_value": null,
+  "allocated_value": 4701604.0,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4701604,
+  "total_st_qty": 4616781,
+  "si_revenue": 1384439380.22,
+  "gm_pct": 20.8407,
+  "levers": [
+   "SI",
+   "ST"
+  ],
+  "objective": {
+   "type": "ALLOCATE",
+   "metric": null
+  },
+  "distribution": "WEIGHTED",
+  "performance_scores": [
+   {
+    "customer_key": 101,
+    "region_key": 1,
+    "st_growth_pct": 11.65,
+    "sell_through_pct": 93.03,
+    "woi": 10.4,
+    "regional_score": 1.094,
+    "overall_score": 1.0008,
+    "score": 0.9997,
+    "customer": "HP",
+    "region": "North America"
+   },
+   {
+    "customer_key": 102,
+    "region_key": 1,
+    "st_growth_pct": 4.75,
+    "sell_through_pct": 97.41,
+    "woi": 10.2,
+    "regional_score": 1.3,
+    "overall_score": 1.1252,
+    "score": 1.1574,
+    "customer": "Lenovo",
+    "region": "North America"
+   },
+   {
+    "customer_key": 103,
+    "region_key": 1,
+    "st_growth_pct": 10.22,
+    "sell_through_pct": 95.58,
+    "woi": 10.24,
+    "regional_score": 1.2368,
+    "overall_score": 0.9388,
+    "score": 1.0383,
+    "customer": "Dell",
+    "region": "North America"
+   },
+   {
+    "customer_key": 104,
+    "region_key": 1,
+    "st_growth_pct": 7.46,
+    "sell_through_pct": 94.4,
+    "woi": 10.74,
+    "regional_score": 0.8941,
+    "overall_score": 1.0487,
+    "score": 0.9272,
+    "customer": "Asus",
+    "region": "North America"
+   },
+   {
+    "customer_key": 105,
+    "region_key": 1,
+    "st_growth_pct": 10.85,
+    "sell_through_pct": 91.41,
+    "woi": 10.81,
+    "regional_score": 0.9373,
+    "overall_score": 0.8904,
+    "score": 0.8723,
+    "customer": "Acer",
+    "region": "North America"
+   },
+   {
+    "customer_key": 106,
+    "region_key": 1,
+    "st_growth_pct": 9.38,
+    "sell_through_pct": 91.28,
+    "woi": 11.33,
+    "regional_score": 0.8059,
+    "overall_score": 0.961,
+    "score": 0.8432,
+    "customer": "MSI",
+    "region": "North America"
+   }
+  ],
+  "constraints_satisfied": true,
+  "rules": [
+   {
+    "rule": "SI quantity for North America = +10% vs baseline in FY27 Q1 -> 229,119",
+    "metric": "SI_QTY",
+    "operator": "EQ",
+    "priority": "HARD",
+    "target": 229119.0,
+    "baseline": 208290.0,
+    "achieved": 229119.0,
+    "status": "MET",
+    "gap": 0.0
+   }
+  ],
+  "kpi_comparison": {
+   "SI_QTY": {
+    "reference": 4684365.0,
+    "plan": 4701604.0,
+    "change": 17239.0,
+    "change_pct": 0.368
+   },
+   "ST_QTY": {
+    "reference": 4600000.0,
+    "plan": 4616781.0,
+    "change": 16781.0,
+    "change_pct": 0.3648
+   },
+   "SO_QTY": {
+    "reference": 4232421.0,
+    "plan": 4247882.0,
+    "change": 15461.0,
+    "change_pct": 0.3653
+   },
+   "SI_REVENUE": {
+    "reference": 1379054133.86,
+    "plan": 1384439380.22,
+    "change": 5385246.36,
+    "change_pct": 0.3905
+   },
+   "ST_REVENUE": {
+    "reference": 1452369230.92,
+    "plan": 1457972467.7,
+    "change": 5603236.78,
+    "change_pct": 0.3858
+   },
+   "GM_USD": {
+    "reference": 287357419.55,
+    "plan": 288527301.34,
+    "change": 1169881.79,
+    "change_pct": 0.4071
+   },
+   "GM_PCT": {
+    "reference": 20.8373,
+    "plan": 20.8407,
+    "change": 0.0034,
+    "change_pct": 0.0163
+   },
+   "ST_PCT": {
+    "reference": 98.199,
+    "plan": 98.1959,
+    "change": -0.0031,
+    "change_pct": -0.0032
+   },
+   "END_EOH": {
+    "reference": 1069057.0,
+    "plan": 1069515.0,
+    "change": 458.0,
+    "change_pct": 0.0428
+   },
+   "END_WOI": {
+    "reference": 10.6,
+    "plan": 10.6,
+    "change": 0.0,
+    "change_pct": 0.0
+   }
+  },
+  "rollups": [
+   {
+    "level": "Region",
+    "member": "APeJ",
+    "SI_ref": 568658.0,
+    "SI_plan": 568658.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 561312.0,
+    "ST_plan": 561312.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Region",
+    "member": "EMEA",
+    "SI_ref": 909600.0,
+    "SI_plan": 909600.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 894718.0,
+    "ST_plan": 894718.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Region",
+    "member": "Greater China",
+    "SI_ref": 856208.0,
+    "SI_plan": 856208.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 838112.0,
+    "ST_plan": 838112.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Region",
+    "member": "India",
+    "SI_ref": 289301.0,
+    "SI_plan": 289301.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 285854.0,
+    "ST_plan": 285854.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Region",
+    "member": "Japan",
+    "SI_ref": 315303.0,
+    "SI_plan": 315303.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 310394.0,
+    "ST_plan": 310394.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Region",
+    "member": "Latin America",
+    "SI_ref": 563259.0,
+    "SI_plan": 563259.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 548974.0,
+    "ST_plan": 548974.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Region",
+    "member": "North America",
+    "SI_ref": 1182036.0,
+    "SI_plan": 1199275.0,
+    "SI_change": 17239.0,
+    "SI_change_pct": 1.458,
+    "ST_ref": 1160636.0,
+    "ST_plan": 1177417.0,
+    "ST_change": 16781.0
+   },
+   {
+    "level": "Mega region",
+    "member": "Americas",
+    "SI_ref": 1745295.0,
+    "SI_plan": 1762534.0,
+    "SI_change": 17239.0,
+    "SI_change_pct": 0.988,
+    "ST_ref": 1709610.0,
+    "ST_plan": 1726391.0,
+    "ST_change": 16781.0
+   },
+   {
+    "level": "Mega region",
+    "member": "Asia Pacific",
+    "SI_ref": 2029470.0,
+    "SI_plan": 2029470.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 1995672.0,
+    "ST_plan": 1995672.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Mega region",
+    "member": "EMEA",
+    "SI_ref": 909600.0,
+    "SI_plan": 909600.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 894718.0,
+    "ST_plan": 894718.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Customer",
+    "member": "Acer",
+    "SI_ref": 510389.0,
+    "SI_plan": 512092.0,
+    "SI_change": 1703.0,
+    "SI_change_pct": 0.334,
+    "ST_ref": 499358.0,
+    "ST_plan": 501024.0,
+    "ST_change": 1666.0
+   },
+   {
+    "level": "Customer",
+    "member": "Asus",
+    "SI_ref": 672882.0,
+    "SI_plan": 675722.0,
+    "SI_change": 2840.0,
+    "SI_change_pct": 0.422,
+    "ST_ref": 664405.0,
+    "ST_plan": 667176.0,
+    "ST_change": 2771.0
+   },
+   {
+    "level": "Customer",
+    "member": "Dell",
+    "SI_ref": 827190.0,
+    "SI_plan": 829733.0,
+    "SI_change": 2543.0,
+    "SI_change_pct": 0.307,
+    "ST_ref": 809730.0,
+    "ST_plan": 812205.0,
+    "ST_change": 2475.0
+   },
+   {
+    "level": "Customer",
+    "member": "HP",
+    "SI_ref": 1066751.0,
+    "SI_plan": 1069415.0,
+    "SI_change": 2664.0,
+    "SI_change_pct": 0.25,
+    "ST_ref": 1051489.0,
+    "ST_plan": 1054077.0,
+    "ST_change": 2588.0
+   },
+   {
+    "level": "Customer",
+    "member": "Lenovo",
+    "SI_ref": 1353115.0,
+    "SI_plan": 1359994.0,
+    "SI_change": 6879.0,
+    "SI_change_pct": 0.508,
+    "ST_ref": 1323614.0,
+    "ST_plan": 1330307.0,
+    "ST_change": 6693.0
+   },
+   {
+    "level": "Customer",
+    "member": "MSI",
+    "SI_ref": 254038.0,
+    "SI_plan": 254648.0,
+    "SI_change": 610.0,
+    "SI_change_pct": 0.24,
+    "ST_ref": 251404.0,
+    "ST_plan": 251992.0,
+    "ST_change": 588.0
+   },
+   {
+    "level": "GTM group",
+    "member": "Component",
+    "SI_ref": 254038.0,
+    "SI_plan": 254648.0,
+    "SI_change": 610.0,
+    "SI_change_pct": 0.24,
+    "ST_ref": 251404.0,
+    "ST_plan": 251992.0,
+    "ST_change": 588.0
+   },
+   {
+    "level": "GTM group",
+    "member": "MNC",
+    "SI_ref": 4430327.0,
+    "SI_plan": 4446956.0,
+    "SI_change": 16629.0,
+    "SI_change_pct": 0.375,
+    "ST_ref": 4348596.0,
+    "ST_plan": 4364789.0,
+    "ST_change": 16193.0
+   },
+   {
+    "level": "Product family",
+    "member": "Ryzen AI Mobile",
+    "SI_ref": 2150457.0,
+    "SI_plan": 2158622.0,
+    "SI_change": 8165.0,
+    "SI_change_pct": 0.38,
+    "ST_ref": 2051317.0,
+    "ST_plan": 2059265.0,
+    "ST_change": 7948.0
+   },
+   {
+    "level": "Product family",
+    "member": "Ryzen Desktop",
+    "SI_ref": 639242.0,
+    "SI_plan": 641306.0,
+    "SI_change": 2064.0,
+    "SI_change_pct": 0.323,
+    "ST_ref": 637745.0,
+    "ST_plan": 639748.0,
+    "ST_change": 2003.0
+   },
+   {
+    "level": "Product family",
+    "member": "Ryzen Mobile",
+    "SI_ref": 1796765.0,
+    "SI_plan": 1803270.0,
+    "SI_change": 6505.0,
+    "SI_change_pct": 0.362,
+    "ST_ref": 1815092.0,
+    "ST_plan": 1821437.0,
+    "ST_change": 6345.0
+   },
+   {
+    "level": "Product family",
+    "member": "Threadripper PRO",
+    "SI_ref": 97901.0,
+    "SI_plan": 98406.0,
+    "SI_change": 505.0,
+    "SI_change_pct": 0.516,
+    "ST_ref": 95846.0,
+    "ST_plan": 96331.0,
+    "ST_change": 485.0
+   },
+   {
+    "level": "Brand",
+    "member": "Ryzen 5",
+    "SI_ref": 968328.0,
+    "SI_plan": 972004.0,
+    "SI_change": 3676.0,
+    "SI_change_pct": 0.38,
+    "ST_ref": 982821.0,
+    "ST_plan": 986413.0,
+    "ST_change": 3592.0
+   },
+   {
+    "level": "Brand",
+    "member": "Ryzen 7",
+    "SI_ref": 955864.0,
+    "SI_plan": 959039.0,
+    "SI_change": 3175.0,
+    "SI_change_pct": 0.332,
+    "ST_ref": 960052.0,
+    "ST_plan": 963137.0,
+    "ST_change": 3085.0
+   },
+   {
+    "level": "Brand",
+    "member": "Ryzen 9",
+    "SI_ref": 511815.0,
+    "SI_plan": 513533.0,
+    "SI_change": 1718.0,
+    "SI_change_pct": 0.336,
+    "ST_ref": 509964.0,
+    "ST_plan": 511635.0,
+    "ST_change": 1671.0
+   },
+   {
+    "level": "Brand",
+    "member": "Ryzen AI 7",
+    "SI_ref": 1281052.0,
+    "SI_plan": 1286284.0,
+    "SI_change": 5232.0,
+    "SI_change_pct": 0.408,
+    "ST_ref": 1236549.0,
+    "ST_plan": 1241629.0,
+    "ST_change": 5080.0
+   },
+   {
+    "level": "Brand",
+    "member": "Ryzen AI 9",
+    "SI_ref": 869405.0,
+    "SI_plan": 872338.0,
+    "SI_change": 2933.0,
+    "SI_change_pct": 0.337,
+    "ST_ref": 814768.0,
+    "ST_plan": 817636.0,
+    "ST_change": 2868.0
+   },
+   {
+    "level": "Brand",
+    "member": "Threadripper PRO",
+    "SI_ref": 97901.0,
+    "SI_plan": 98406.0,
+    "SI_change": 505.0,
+    "SI_change_pct": 0.516,
+    "ST_ref": 95846.0,
+    "ST_plan": 96331.0,
+    "ST_change": 485.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen 5 D560",
+    "SI_ref": 253972.0,
+    "SI_plan": 254855.0,
+    "SI_change": 883.0,
+    "SI_change_pct": 0.348,
+    "ST_ref": 255596.0,
+    "ST_plan": 256454.0,
+    "ST_change": 858.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen 5 M530",
+    "SI_ref": 714356.0,
+    "SI_plan": 717149.0,
+    "SI_change": 2793.0,
+    "SI_change_pct": 0.391,
+    "ST_ref": 727225.0,
+    "ST_plan": 729959.0,
+    "ST_change": 2734.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen 7 D770",
+    "SI_ref": 272603.0,
+    "SI_plan": 273450.0,
+    "SI_change": 847.0,
+    "SI_change_pct": 0.311,
+    "ST_ref": 270217.0,
+    "ST_plan": 271040.0,
+    "ST_change": 823.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen 7 M760",
+    "SI_ref": 683261.0,
+    "SI_plan": 685589.0,
+    "SI_change": 2328.0,
+    "SI_change_pct": 0.341,
+    "ST_ref": 689835.0,
+    "ST_plan": 692097.0,
+    "ST_change": 2262.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen 9 D990",
+    "SI_ref": 112667.0,
+    "SI_plan": 113001.0,
+    "SI_change": 334.0,
+    "SI_change_pct": 0.296,
+    "ST_ref": 111932.0,
+    "ST_plan": 112254.0,
+    "ST_change": 322.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen 9 M980",
+    "SI_ref": 399148.0,
+    "SI_plan": 400532.0,
+    "SI_change": 1384.0,
+    "SI_change_pct": 0.347,
+    "ST_ref": 398032.0,
+    "ST_plan": 399381.0,
+    "ST_change": 1349.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen AI 7 M540",
+    "SI_ref": 676038.0,
+    "SI_plan": 678896.0,
+    "SI_change": 2858.0,
+    "SI_change_pct": 0.423,
+    "ST_ref": 655192.0,
+    "ST_plan": 657956.0,
+    "ST_change": 2764.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen AI 7 M550",
+    "SI_ref": 605014.0,
+    "SI_plan": 607388.0,
+    "SI_change": 2374.0,
+    "SI_change_pct": 0.392,
+    "ST_ref": 581357.0,
+    "ST_plan": 583673.0,
+    "ST_change": 2316.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen AI 9 HX 650",
+    "SI_ref": 353890.0,
+    "SI_plan": 355137.0,
+    "SI_change": 1247.0,
+    "SI_change_pct": 0.352,
+    "ST_ref": 333775.0,
+    "ST_plan": 334998.0,
+    "ST_change": 1223.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen AI 9 HX 670",
+    "SI_ref": 41819.0,
+    "SI_plan": 41819.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 29735.0,
+    "ST_plan": 29735.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Product",
+    "member": "Ryzen AI 9 M640",
+    "SI_ref": 473696.0,
+    "SI_plan": 475382.0,
+    "SI_change": 1686.0,
+    "SI_change_pct": 0.356,
+    "ST_ref": 451258.0,
+    "ST_plan": 452903.0,
+    "ST_change": 1645.0
+   },
+   {
+    "level": "Product",
+    "member": "Threadripper PRO W32",
+    "SI_ref": 48969.0,
+    "SI_plan": 49213.0,
+    "SI_change": 244.0,
+    "SI_change_pct": 0.498,
+    "ST_ref": 47532.0,
+    "ST_plan": 47767.0,
+    "ST_change": 235.0
+   },
+   {
+    "level": "Product",
+    "member": "Threadripper PRO W64",
+    "SI_ref": 48932.0,
+    "SI_plan": 49193.0,
+    "SI_change": 261.0,
+    "SI_change_pct": 0.533,
+    "ST_ref": 48314.0,
+    "ST_plan": 48564.0,
+    "ST_change": 250.0
+   },
+   {
+    "level": "Distributor",
+    "member": "APeJ Distributor A",
+    "SI_ref": 511143.0,
+    "SI_plan": 511143.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 504955.0,
+    "ST_plan": 504955.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "APeJ Distributor B",
+    "SI_ref": 57515.0,
+    "SI_plan": 57515.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 56357.0,
+    "ST_plan": 56357.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "EMEA Distributor A",
+    "SI_ref": 507378.0,
+    "SI_plan": 507378.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 498738.0,
+    "ST_plan": 498738.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "EMEA Distributor B",
+    "SI_ref": 358531.0,
+    "SI_plan": 358531.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 352614.0,
+    "ST_plan": 352614.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "EMEA Distributor C",
+    "SI_ref": 43691.0,
+    "SI_plan": 43691.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 43366.0,
+    "ST_plan": 43366.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "Greater China Distributor A",
+    "SI_ref": 460594.0,
+    "SI_plan": 460594.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 450669.0,
+    "ST_plan": 450669.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "Greater China Distributor B",
+    "SI_ref": 342723.0,
+    "SI_plan": 342723.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 335062.0,
+    "ST_plan": 335062.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "Greater China Distributor C",
+    "SI_ref": 52891.0,
+    "SI_plan": 52891.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 52381.0,
+    "ST_plan": 52381.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "India Distributor A",
+    "SI_ref": 267838.0,
+    "SI_plan": 267838.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 264739.0,
+    "ST_plan": 264739.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "India Distributor B",
+    "SI_ref": 21463.0,
+    "SI_plan": 21463.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 21115.0,
+    "ST_plan": 21115.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "Japan Distributor A",
+    "SI_ref": 292975.0,
+    "SI_plan": 292975.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 287918.0,
+    "ST_plan": 287918.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "Japan Distributor B",
+    "SI_ref": 22328.0,
+    "SI_plan": 22328.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 22476.0,
+    "ST_plan": 22476.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "LATAM Distributor A",
+    "SI_ref": 520352.0,
+    "SI_plan": 520352.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 507295.0,
+    "ST_plan": 507295.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "LATAM Distributor B",
+    "SI_ref": 42907.0,
+    "SI_plan": 42907.0,
+    "SI_change": 0.0,
+    "SI_change_pct": 0.0,
+    "ST_ref": 41679.0,
+    "ST_plan": 41679.0,
+    "ST_change": 0.0
+   },
+   {
+    "level": "Distributor",
+    "member": "NA Distributor A",
+    "SI_ref": 611594.0,
+    "SI_plan": 620548.0,
+    "SI_change": 8954.0,
+    "SI_change_pct": 1.464,
+    "ST_ref": 603295.0,
+    "ST_plan": 612019.0,
+    "ST_change": 8724.0
+   },
+   {
+    "level": "Distributor",
+    "member": "NA Distributor B",
+    "SI_ref": 500049.0,
+    "SI_plan": 507395.0,
+    "SI_change": 7346.0,
+    "SI_change_pct": 1.469,
+    "ST_ref": 488254.0,
+    "ST_plan": 495393.0,
+    "ST_change": 7139.0
+   },
+   {
+    "level": "Distributor",
+    "member": "NA Distributor C",
+    "SI_ref": 70393.0,
+    "SI_plan": 71332.0,
+    "SI_change": 939.0,
+    "SI_change_pct": 1.334,
+    "ST_ref": 69087.0,
+    "ST_plan": 70005.0,
+    "ST_change": 918.0
+   },
+   {
+    "level": "Distributor tier",
+    "member": "Tier 1",
+    "SI_ref": 4373177.0,
+    "SI_plan": 4389477.0,
+    "SI_change": 16300.0,
+    "SI_change_pct": 0.373,
+    "ST_ref": 4293539.0,
+    "ST_plan": 4309402.0,
+    "ST_change": 15863.0
+   },
+   {
+    "level": "Distributor tier",
+    "member": "Tier 2",
+    "SI_ref": 311188.0,
+    "SI_plan": 312127.0,
+    "SI_change": 939.0,
+    "SI_change_pct": 0.302,
+    "ST_ref": 306461.0,
+    "ST_plan": 307379.0,
+    "ST_change": 918.0
+   }
+  ],
+  "cells": 826,
+  "frozen_cells": 658,
+  "starting_point": "baseline version 2",
+  "method": [
+   {
+    "step": "LEVERS",
+    "levers": [
+     "SI",
+     "ST"
+    ],
+    "note": "only these quantities may change; the others stay at the reference"
+   },
+   {
+    "step": "SCOPE",
+    "cells": 826,
+    "free_cells": 168,
+    "frozen_cells": 658,
+    "not_available_cell_quarters": 62,
+    "note": "frozen cells keep their reference SI, ST and inventory"
+   },
+   {
+    "step": "DISTRIBUTION",
+    "mode": "WEIGHTED",
+    "customer_region_scores": 6,
+    "score_range": [
+     0.843,
+     1.157
+    ],
+    "note": "per customer x region; share of an increase ~ baseline x score, of a decrease ~ baseline / score"
+   },
+   {
+    "step": "OBJECTIVE",
+    "type": "ALLOCATE",
+    "metric": null,
+    "formula": "minimise sum w x (x - ref)^2 / ref  (least relative change, spread in proportion to the reference); plus keep each distributor's weeks of inventory",
+    "lexicographic": false
+   },
+   {
+    "step": "SOLVE",
+    "solver": "Clarabel (interior-point QP)",
+    "status": "OPTIMAL",
+    "seconds": 17.322,
+    "variables": 9912,
+    "free_variables": 1320,
+    "constraints": 3305,
+    "build_seconds": 0.185
+   },
+   {
+    "step": "ROUNDING",
+    "fractional_values": 1319,
+    "method": "MILP (exact volume rules, inventory >= 0)",
+    "rules_kept_exact": 1,
+    "status": "optimal"
+   },
+   {
+    "step": "VALIDATION",
+    "structural_problems": [],
+    "rules_checked": 1,
+    "hard_rules_missed": 0,
+    "note": "every metric recomputed from the integer plan, independently of the solver"
+   }
+  ],
+  "seconds": 18.62
+ },
+ "diagnostics": [],
+ "warnings": [],
+ "result_rows": 36220
+}

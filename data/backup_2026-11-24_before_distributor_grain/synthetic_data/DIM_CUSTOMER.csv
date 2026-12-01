@@ -1,0 +1,11 @@
+customer_key,customer_number,customer_name,customer_type,customer_category,customer_account_group,customer_classification,sales_organization,distribution_channel,gtm_group,is_active,created_at
+-1,N/A,Not Applicable,N/A,N/A,N/A,Not Applicable member for rows whose source grain has no customer,N/A,N/A,N/A,1,2026-09-01 08:00:00
+101,SYN-C100101,HP,Direct OEM,OEM,Z001,MNC customer (synthetic),SO-1000,OEM Direct,MNC,1,2026-09-01 08:00:00
+102,SYN-C100102,Lenovo,Direct OEM,OEM,Z001,MNC customer (synthetic),SO-1000,OEM Direct,MNC,1,2026-09-01 08:00:00
+103,SYN-C100103,Dell,Direct OEM,OEM,Z001,MNC customer (synthetic),SO-1000,OEM Direct,MNC,1,2026-09-01 08:00:00
+104,SYN-C100104,Asus,Direct OEM,OEM,Z001,MNC customer (synthetic),SO-1000,OEM Direct,MNC,1,2026-09-01 08:00:00
+105,SYN-C100105,Acer,Direct OEM,OEM,Z001,MNC customer (synthetic),SO-1000,OEM Direct,MNC,1,2026-09-01 08:00:00
+106,SYN-C100106,MSI,Component customer,OEM,Z001,Component customer (synthetic),SO-1000,OEM Direct,Component,1,2026-09-01 08:00:00
+201,SYN-C200201,Americas Distribution,Authorized Distributor,DISTRIBUTION,Z002,Distribution customer (synthetic),SO-2000,Distribution,Distribution,1,2026-09-01 08:00:00
+202,SYN-C200202,EMEA Distribution,Authorized Distributor,DISTRIBUTION,Z002,Distribution customer (synthetic),SO-2000,Distribution,Distribution,1,2026-09-01 08:00:00
+203,SYN-C200203,APJ Distribution,Authorized Distributor,DISTRIBUTION,Z002,Distribution customer (synthetic),SO-2000,Distribution,Distribution,1,2026-09-01 08:00:00

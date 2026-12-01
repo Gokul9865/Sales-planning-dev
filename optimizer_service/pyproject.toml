@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sales-optimizer"
+version = "1.0.0"
+description = "AMD Sales Planning Optimizer - Phase 1 (Pyomo + HiGHS). Synthetic data only."
+requires-python = ">=3.11"
+dependencies = [
+    "pyomo==6.11.0",
+    "highspy==1.16.0",
+    "clarabel==0.11.1",       # least-change QP solver (engine/qp_bridge.py)
+    "scipy>=1.11",            # sparse matrices for the Clarabel bridge
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "sqlalchemy>=2.0",
+    "pydantic>=2.7",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+]
+
+[tool.setuptools.packages.find]
+include = ["sales_optimizer*"]

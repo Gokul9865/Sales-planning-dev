@@ -1,0 +1,6 @@
+scenario_id,scenario_name,scenario_description,scenario_type,planning_year,baseline_version_id,scenario_status,scenario_version,parent_scenario_id,created_by,created_at,updated_at,approved_by,approved_at
+1001,FY27 Water Level Plan,"Top-down allocation of the FY27 SI volume target (4,890K units) with EMEA >= 20% share; revised with EMEA +5%",TOP_DOWN_ALLOCATION,FY27,2,APPROVED,2,,user_01,2026-11-09 10:00:00,2026-11-11 09:30:00,user_03,2026-11-11 09:30:00
+1002,FY27 ST Forecast,Bottom-up sell-through forecast from baseline with Ryzen AI H2 uplift and Greater China softness,BOTTOM_UP_FORECAST,FY27,2,COMPLETED,1,,user_02,2026-11-09 14:30:00,2026-11-09 15:06:00,,
+1003,FY27 Margin Focus,"Top-down allocation of 4,890K SI units maximising GM%; first run infeasible, minimum GM% relaxed",TOP_DOWN_ALLOCATION,FY27,2,COMPLETED,2,,user_01,2026-11-10 10:40:00,2026-11-10 11:46:00,,
+1004,FY27 Best Case,"Clone of Water Level Plan: stretch SI target 5,200K, +8% demand, max 14 weeks of inventory",TOP_DOWN_ALLOCATION,FY27,2,COMPLETED,1,1001,user_01,2026-11-10 08:45:00,2026-11-10 09:36:00,,
+1005,FY27 India Growth,Draft top-down scenario with India >= 7% share; volume target not yet provided,TOP_DOWN_ALLOCATION,FY27,2,DRAFT,1,,user_02,2026-11-11 10:15:00,2026-11-11 10:22:00,,

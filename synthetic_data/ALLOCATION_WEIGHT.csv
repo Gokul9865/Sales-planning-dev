@@ -1,0 +1,4 @@
+weight_id,scope_field,member,weight,applies_to,note,is_active,created_by,created_at
+1,customer_keys,102,2.0,BOTH,Example: Lenovo resists change (half the relative change of others),0,planning_admin,2026-11-20 09:00:00
+2,product_keys,1013,0.5,SI,Example: the FY27 launch SKU absorbs more of any change,0,planning_admin,2026-11-20 09:00:00
+3,partner_tiers,Tier 2,1.5,BOTH,Example: keep Tier 2 distributors steadier,0,planning_admin,2026-11-20 09:00:00

@@ -1,0 +1,56 @@
+{
+ "scenario_id": 1006,
+ "execution_id": 5008,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": null,
+  "target_value": null,
+  "allocated_value": 4907824,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4907824,
+  "total_st_qty": 4780442,
+  "si_revenue": 1475623462.54,
+  "gm_pct": 21.8456,
+  "funding": 74978584.52,
+  "margin_tilt": 0.0,
+  "rules": [
+   {
+    "rule": "ST quantity for North America = +15% vs baseline -> 1,383,421",
+    "metric": "ST_QTY",
+    "status": "APPLIED",
+    "achieved": 1383417,
+    "baseline": 1202975.0,
+    "target": 1383421.25,
+    "note": "demand factor applied (overlapping assumptions compound)"
+   }
+  ],
+  "locked_combinations": 358,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "DEMAND",
+    "rule": "ST quantity for North America = +15% vs baseline -> 1,383,421",
+    "factor": 1.15,
+    "combinations": 69,
+    "quarters": "all"
+   },
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 69,
+    "kept_at_reference": 358,
+    "held_combinations": 358,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 4907824,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [],
+ "result_rows": 18968
+}

@@ -1,0 +1,27 @@
+{
+ "scenario_id": 1003,
+ "execution_id": 5006,
+ "execution_status": "INFEASIBLE",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {},
+ "diagnostics": [
+  {
+   "code": "GM_FLOOR_UNREACHABLE",
+   "metric": "GM_PCT",
+   "scope": {
+    "region_keys": [],
+    "customer_keys": [],
+    "product_keys": [],
+    "brands": [],
+    "label": "AMD total"
+   },
+   "requested": 23.0,
+   "achievable_max": 22.86,
+   "baseline": 21.82,
+   "message": "GM% for AMD total must reach 23.00% but the most the allocation can reach within the volume-change and inventory limits is 22.86%"
+  }
+ ],
+ "warnings": [],
+ "result_rows": 0
+}

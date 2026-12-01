@@ -1,0 +1,108 @@
+{
+ "scenario_id": 1008,
+ "execution_id": 5010,
+ "scenario_version": 1,
+ "scenario_type": "TOP_DOWN_ALLOCATION",
+ "planning_year": "FY27",
+ "baseline_version_id": 2,
+ "start_execution_id": null,
+ "planning_horizon": [
+  202701,
+  202702,
+  202703,
+  202704
+ ],
+ "target": null,
+ "objective": {
+  "type": "ALLOCATE",
+  "metric": null,
+  "scope": null
+ },
+ "include_scope": {
+  "region_keys": [
+   1
+  ],
+  "mega_regions": [],
+  "customer_keys": [],
+  "gtm_groups": [],
+  "product_keys": [],
+  "brands": [],
+  "families": [],
+  "business_units": [],
+  "partner_keys": [],
+  "partner_tiers": [],
+  "label": "North America"
+ },
+ "exclusions": [],
+ "rules": [
+  {
+   "metric": "SI_QTY",
+   "operator": "EQ",
+   "value": 10.0,
+   "basis": "PCT_CHANGE",
+   "scope": {
+    "region_keys": [
+     1
+    ],
+    "mega_regions": [],
+    "customer_keys": [],
+    "gtm_groups": [],
+    "product_keys": [],
+    "brands": [],
+    "families": [],
+    "business_units": [],
+    "partner_keys": [],
+    "partner_tiers": [],
+    "label": "North America"
+   },
+   "share_of": null,
+   "quarters": [
+    202701
+   ],
+   "target_value": 229119.0,
+   "baseline_value": 208290.0,
+   "priority": "HARD",
+   "label": "SI quantity for North America = +10% vs baseline in FY27 Q1 -> 229,119"
+  }
+ ],
+ "levers": [
+  "SI",
+  "ST"
+ ],
+ "distribution": "WEIGHTED",
+ "weights": [],
+ "business_rules": {
+  "distributor_woi_floor_weeks": 6.0,
+  "default_max_mix_shift_pct": 30.0
+ },
+ "options": {
+  "time_limit_seconds": 60,
+  "integer_rounding": true,
+  "diagnose_infeasibility": true,
+  "results_detail": "CELL"
+ },
+ "baseline_context": {
+  "source": "SYNTHETIC FACT_BASELINE_PLANNING - FY27 Baseline - Nov 2026 snapshot (as of 2026-11-07)",
+  "period": "FY27 Q1 - FY27 Q4",
+  "totals": {
+   "SI_QTY": 4684365.0,
+   "ST_QTY": 4600000.0,
+   "BOH": 984692.0,
+   "EOH": 1069057.0,
+   "WOI": 10.6,
+   "SI_REVENUE": 1379054133.86,
+   "SI_COGS": 1091696714.31,
+   "GM_PCT": 20.84
+  },
+  "rules": [
+   {
+    "rule": "SI quantity for North America = +10% vs baseline in FY27 Q1 -> 229,119",
+    "metric": "SI_QTY",
+    "scope": "North America",
+    "baseline": 208290.0,
+    "target": 229119.0,
+    "reference_execution_id": null
+   }
+  ]
+ }
+}

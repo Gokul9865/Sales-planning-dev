@@ -1,0 +1,29 @@
+{
+ "scenario_id": 1014,
+ "execution_id": 5015,
+ "execution_status": "INFEASIBLE",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {},
+ "diagnostics": [
+  {
+   "code": "GM_FLOOR_UNREACHABLE",
+   "metric": "GM_PCT",
+   "scope": {
+    "region_keys": [
+     1
+    ],
+    "customer_keys": [],
+    "product_keys": [],
+    "brands": [],
+    "label": "North America"
+   },
+   "requested": 25.0,
+   "achievable_max": 23.33,
+   "baseline": 22.27,
+   "message": "GM% for North America must reach 25.00% but the most the allocation can reach within the volume-change and inventory limits is 23.33%"
+  }
+ ],
+ "warnings": [],
+ "result_rows": 0
+}

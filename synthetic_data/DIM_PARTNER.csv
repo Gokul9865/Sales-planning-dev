@@ -1,0 +1,19 @@
+partner_key,partner_id,partner_name,partner_type,partner_tier,partner_region_key,owner_name,is_active,created_at
+-1,N/A,Not Applicable,N/A,N/A,,N/A,1,2026-09-01 08:00:00
+301,SYN-P301,NA Distributor A,Authorized Distributor,Tier 1,1,Synthetic channel manager,1,2026-09-01 08:00:00
+302,SYN-P302,NA Distributor B,Authorized Distributor,Tier 1,1,Synthetic channel manager,1,2026-09-01 08:00:00
+303,SYN-P303,NA Distributor C,Authorized Distributor,Tier 2,1,Synthetic channel manager,1,2026-09-01 08:00:00
+304,SYN-P304,LATAM Distributor A,Authorized Distributor,Tier 1,2,Synthetic channel manager,1,2026-09-01 08:00:00
+305,SYN-P305,LATAM Distributor B,Authorized Distributor,Tier 2,2,Synthetic channel manager,1,2026-09-01 08:00:00
+306,SYN-P306,EMEA Distributor A,Authorized Distributor,Tier 1,3,Synthetic channel manager,1,2026-09-01 08:00:00
+307,SYN-P307,EMEA Distributor B,Authorized Distributor,Tier 1,3,Synthetic channel manager,1,2026-09-01 08:00:00
+308,SYN-P308,EMEA Distributor C,Authorized Distributor,Tier 2,3,Synthetic channel manager,1,2026-09-01 08:00:00
+309,SYN-P309,Greater China Distributor A,Authorized Distributor,Tier 1,4,Synthetic channel manager,1,2026-09-01 08:00:00
+310,SYN-P310,Greater China Distributor B,Authorized Distributor,Tier 1,4,Synthetic channel manager,1,2026-09-01 08:00:00
+311,SYN-P311,Greater China Distributor C,Authorized Distributor,Tier 2,4,Synthetic channel manager,1,2026-09-01 08:00:00
+312,SYN-P312,APeJ Distributor A,Authorized Distributor,Tier 1,5,Synthetic channel manager,1,2026-09-01 08:00:00
+313,SYN-P313,APeJ Distributor B,Authorized Distributor,Tier 2,5,Synthetic channel manager,1,2026-09-01 08:00:00
+314,SYN-P314,Japan Distributor A,Authorized Distributor,Tier 1,6,Synthetic channel manager,1,2026-09-01 08:00:00
+315,SYN-P315,Japan Distributor B,Authorized Distributor,Tier 2,6,Synthetic channel manager,1,2026-09-01 08:00:00
+316,SYN-P316,India Distributor A,Authorized Distributor,Tier 1,7,Synthetic channel manager,1,2026-09-01 08:00:00
+317,SYN-P317,India Distributor B,Authorized Distributor,Tier 2,7,Synthetic channel manager,1,2026-09-01 08:00:00

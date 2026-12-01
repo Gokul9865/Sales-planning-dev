@@ -1,0 +1,94 @@
+{
+ "scenario_id": 1018,
+ "execution_id": 5019,
+ "execution_status": "COMPLETED",
+ "synthetic": true,
+ "engine": "mock-engine-2.0 (SYNTHETIC)",
+ "summary": {
+  "target_metric": null,
+  "target_value": null,
+  "allocated_value": 4684383,
+  "reconciliation_status": "VALID",
+  "total_si_qty": 4684383,
+  "total_st_qty": 4600000,
+  "si_revenue": 1406315786.47,
+  "gm_pct": 21.788,
+  "funding": 71723899.62,
+  "margin_tilt": 0.0,
+  "rules": [
+   {
+    "rule": "SI share for APeJ / Lenovo = 40% (share of APeJ) -> 40.00",
+    "metric": "SI_SHARE",
+    "operator": "EQ",
+    "target": 40.0,
+    "achieved": 40.0001,
+    "baseline": 24.4643,
+    "status": "MET"
+   },
+   {
+    "rule": "SI quantity for APeJ = +0% vs baseline -> 591,298",
+    "metric": "SI_QTY",
+    "operator": "EQ",
+    "target": 591298.0,
+    "achieved": 591298,
+    "baseline": 591298.0,
+    "status": "MET"
+   }
+  ],
+  "locked_combinations": 0,
+  "combinations": 427,
+  "method": [
+   {
+    "lever": "POLICY_SI",
+    "recomputed_combinations": 0,
+    "kept_at_reference": 427,
+    "held_combinations": 0,
+    "formula": "SI(q) = ST(q) + WOI(q) x ST(q) / weeks(q) - BOH(q)"
+   },
+   {
+    "lever": "ALLOCATION",
+    "pins": [
+     {
+      "rule": "SI quantity for APeJ = +0% vs baseline -> 591,298",
+      "target": 591298.0,
+      "combinations": 61
+     },
+     {
+      "rule": "SI share for APeJ / Lenovo = 40% (share of APeJ) -> 40.00",
+      "target": 236519.2,
+      "combinations": 10
+     }
+    ],
+    "k_min": 0.7875,
+    "k_max": 1.635,
+    "k_by_region": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0,
+     "6": 1.0,
+     "7": 1.0
+    },
+    "method": "iterative proportional fitting (raking) within inventory and change limits"
+   },
+   {
+    "lever": "ROUND_AND_ROLL",
+    "total_si": 4684383,
+    "note": "integer units, totals kept exact; EOH = BOH + SI - ST rolled quarter by quarter"
+   }
+  ]
+ },
+ "diagnostics": [],
+ "warnings": [
+  {
+   "code": "WOI_BELOW_CUSTOMER_FLOOR",
+   "customer_key": 203,
+   "quarter_key": 202704,
+   "woi": 5.08,
+   "floor": 6.0,
+   "message": "Customer 203 WOI 5.1 wk in 202704 is below the 6-week floor"
+  }
+ ],
+ "result_rows": 18968
+}

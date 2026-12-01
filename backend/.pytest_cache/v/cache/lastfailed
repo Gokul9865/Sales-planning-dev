@@ -1,0 +1,4 @@
+{
+  "tests/test_workflow.py::test_completed_scenario_is_locked_and_new_scenario_inherits_values": true,
+  "tests/test_workflow.py::test_new_scenario_change_replaces_inherited_total": true
+}

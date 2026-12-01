@@ -1,0 +1,8 @@
+region_key,region_code,region_name,subregion,territory,mega_region,super_region,parent_region_key,is_active,created_at
+1,NA,North America,United States & Canada,North America,Americas,Worldwide,,1,2026-09-01 08:00:00
+2,LATAM,Latin America,"Brazil, Mexico & Andean",Latin America,Americas,Worldwide,,1,2026-09-01 08:00:00
+3,EMEA,EMEA,"Western, Central & Eastern Europe, MEA","Europe, Middle East & Africa",EMEA,Worldwide,,1,2026-09-01 08:00:00
+4,GC,Greater China,"PRC, Hong Kong & Taiwan",Greater China,Asia Pacific,Worldwide,,1,2026-09-01 08:00:00
+5,APEJ,APeJ,"ASEAN, ANZ & Korea",Asia Pacific excluding Japan,Asia Pacific,Worldwide,,1,2026-09-01 08:00:00
+6,JP,Japan,Japan,Japan,Asia Pacific,Worldwide,,1,2026-09-01 08:00:00
+7,IN,India,India & South Asia,India,Asia Pacific,Worldwide,,1,2026-09-01 08:00:00
